@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Super Social Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #0055FF 0%, #7A2BFF 55%, #FF007F 100%);
+    color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px; line-height: 1.6;
+  }
+  .card {
+    background: rgba(255,255,255,0.10); backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2); border-radius: 24px;
+    max-width: 560px; padding: 48px 40px; text-align: center;
+  }
+  h1 { font-size: 32px; margin-bottom: 8px; }
+  .tag { opacity: 0.85; font-size: 15px; margin-bottom: 28px; }
+  p { opacity: 0.92; margin-bottom: 20px; font-size: 15px; }
+  .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+  a {
+    color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.4);
+    padding: 10px 20px; border-radius: 999px; font-size: 14px; transition: background .2s;
+  }
+  a:hover { background: rgba(255,255,255,0.18); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Super Social Studio</h1>
+    <div class="tag">Creator OS · Personal content management tool</div>
+    <p>Super Social Studio is a personal, single-user tool that lets its owner upload, organize, schedule
+    and publish their own short-form video content to their own connected social accounts
+    (TikTok, Instagram, YouTube) from one place.</p>
+    <p>It is a private tool, not a public service, and only accesses the owner's own connected accounts.</p>
+    <div class="links">
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</body>
+</html>
